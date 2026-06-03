@@ -1,0 +1,51 @@
+{
+  "artifact_id": "1.0.0-52b845fa75ed",
+  "data_source": "synthetic",
+  "n_rows": 1461,
+  "test_days": 90,
+  "best_model": "Linear Regression",
+  "baseline_rmse": 202.2068,
+  "headline_rmse_improvement_pct": 52.5,
+  "models": [
+    {
+      "model": "Seasonal-Naive (baseline)",
+      "mae": 153.2488,
+      "rmse": 202.2068,
+      "mape": 4.1064,
+      "r2": 0.1387,
+      "rmse_improvement_pct": 0.0
+    },
+    {
+      "model": "Linear Regression",
+      "mae": 67.5675,
+      "rmse": 96.0543,
+      "mape": 1.8781,
+      "r2": 0.8056,
+      "rmse_improvement_pct": 52.5
+    },
+    {
+      "model": "Random Forest",
+      "mae": 91.6429,
+      "rmse": 115.2098,
+      "mape": 2.4888,
+      "r2": 0.7204,
+      "rmse_improvement_pct": 43.02
+    },
+    {
+      "model": "XGBoost",
+      "mae": 101.5716,
+      "rmse": 129.6939,
+      "mape": 2.7363,
+      "r2": 0.6457,
+      "rmse_improvement_pct": 35.86
+    },
+    {
+      "model": "SARIMA",
+      "mae": 120.2585,
+      "rmse": 147.1511,
+      "mape": 3.348,
+      "r2": 0.5438,
+      "rmse_improvement_pct": 27.23
+    }
+  ]
+}

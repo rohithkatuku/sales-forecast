@@ -9,8 +9,8 @@ venv/
 data/raw/*
 !data/raw/.gitkeep
 
-# Generated artifacts and reports are reproducible from `python train.py`
+# The trained binary model is large/regenerable — keep it out of git.
 models/*.joblib
-reports/figures/*.png
-reports/figures/*.html
-reports/metrics.json
+
+# Figures and the metrics report ARE committed so they render on GitHub
+# (regenerate them any time with `python train.py`).
