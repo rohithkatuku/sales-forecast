@@ -1,0 +1,2 @@
+# Drop a real sales CSV here (named sales.csv or train.csv) to train on it
+# instead of the bundled synthetic data. See README "Using a real dataset".

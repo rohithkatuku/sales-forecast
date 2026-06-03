@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Data: raw inputs are not versioned (drop your own Kaggle CSV here)
+data/raw/*
+!data/raw/.gitkeep
+
+# Generated artifacts and reports are reproducible from `python train.py`
+models/*.joblib
+reports/figures/*.png
+reports/figures/*.html
+reports/metrics.json

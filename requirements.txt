@@ -1,0 +1,10 @@
+# Pinned to the versions this project was built and verified against.
+numpy==2.4.6
+pandas==3.0.3
+scikit-learn==1.9.0
+statsmodels==0.14.6
+xgboost==3.2.0
+matplotlib==3.10.9
+plotly==6.7.0
+joblib==1.5.3
+pytest==9.0.3
